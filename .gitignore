@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+
+# Node
+node_modules/
+.next/
+*.tsbuildinfo
+next-env.d.ts
+
+# Secrets
+.env*
+!.env.example
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+.claude/
